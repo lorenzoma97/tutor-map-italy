@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T14:21:33.883025",
+  "timestamp": "2026-12-25T13:09:12.439988",
   "hardcoded_count": 202,
   "alerts": [
     {
@@ -17,7 +17,7 @@
   "autostrade_date": null,
   "sicurauto_count": 202,
   "tutor30_count": 0,
-  "sicurauto_date": "2026-12-21",
+  "sicurauto_date": "2026-12-23",
   "polizia_pdf_count": 15,
   "polizia_pdf_date": null
 }
